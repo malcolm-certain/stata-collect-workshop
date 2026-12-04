@@ -13,11 +13,6 @@ use "$root/workshop_data", clear
 *********************************BALANCE TABLE**********************************
 ********************************************************************************
 
-//note: this is not important for difference-in-differences
-//since time invariant demographic differences will be eliminated
-//but i am showing how to do it in case you don't have diff in diff data
-//isolating a single pre-year for this
-
 collect clear
 preserve
 keep if year == 2013
